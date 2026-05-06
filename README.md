@@ -176,3 +176,20 @@ def handle_message(event, say):
 - 外部SaaS連携はすべてモック実装（実APIキー取得後に差し替え）
 - Phase 1は `ingest.py` を先に実行しないと `chatbot.py` が動作しない
 - 全テストは Claude API・ChromaDB をモック化してあり、実費は発生しない
+
+## 次のステップ（TODO）
+
+ポートフォリオ・副業案件への展開を見据えた今後のタスク：
+
+- [ ] 実APIキーで Phase 1〜3 の動作確認（`ingest.py` → `chatbot.py` → extractor → slack_mock）
+- [ ] Streamlit UI のスクリーンショット取得 → README へ画像追加
+- [ ] Zenn記事化（製造業×Pythonの観点で「営業事務AI自動化」の解説）
+- [ ] LinkedIn / クラウドワークスのプロフィールに実装例として追記
+- [ ] 副業案件の提案資料に直近の実装例として本リポジトリURLを掲載
+- [ ] n8nワークフローとの統合PoC（Zoom録画完了→自動文字起こし→Phase 2抽出→Salesforce登録の完全自動化）
+- [ ] Phase 1の文書同期自動化（Notion / Google Drive変更検知 → ingest再実行）
+- [ ] Claude API 月次トークン利用量ロギング（コスト可視化ダッシュボード）
+
+## ライセンス
+
+未指定（個人ポートフォリオ用途）。商用利用・引用の際はリポジトリオーナーまでお問い合わせください。

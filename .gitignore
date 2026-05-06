@@ -1,0 +1,9 @@
+.env
+__pycache__/
+*.pyc
+chroma_db/
+phase2_minutes/data/output/
+*.log
+.pytest_cache/
+.venv/
+venv/
